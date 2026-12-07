@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.93 - 2026-12-07
+- SingleStoreDB Toolbox Version 1.19.5
+
 ## 0.2.92 - 2026-11-25
 - SingleStoreDB Version 10.10.0
 
